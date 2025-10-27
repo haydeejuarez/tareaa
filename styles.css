@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #333;
+}
+
+#contador {
+    font-size: 48px;
+    margin: 20px 0;
+    color: #0077cc;
+}
+
+.botones button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    background-color: #0077cc;
+    color: white;
+    transition: 0.2s;
+}
+
+.botones button:hover {
+    background-color: #005fa3;
+}
